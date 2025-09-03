@@ -10,6 +10,37 @@ La page s'ouvre avec une liste des clés actuellement en place, s'il y en a. Une
 
 Toutes les applications ne peuvent pas accéder au webservice de PrestaShop : vous décidez qui le peut, et ce que chacune est autorisée à faire. Chaque application dispose d'une clé de connexion unique, avec des droits d'accès spécifiques.
 
+## API Admin PrestaShop 9
+
+PrestaShop 9 introduit une **nouvelle API Admin** alimentée par API Platform, remplaçant le système de webservice legacy. Cette nouvelle API offre :
+
+### Fonctionnalités clés
+- **Conception RESTful** : API REST moderne avec réponses JSON
+- **Intégration API Platform** : Construite sur le framework robuste API Platform
+- **Meilleure authentification** : Sécurité et contrôle d'accès améliorés
+- **Documentation complète** : Documentation d'API auto-générée
+- **Standards modernes** : Suit les meilleures pratiques d'API actuelles
+
+### Points de terminaison disponibles
+L'API Admin inclut des points de terminaison pour :
+- Gestion des produits et du catalogue
+- Gestion des commandes et des clients
+- Gestion des modules
+- Paramètres de configuration
+- Et bien plus encore...
+
+### Accéder à l'API
+- **Documentation** : Disponible dans votre back-office à `/api/docs`
+- **URL de base** : `/api/v1/`
+- **Authentification** : Utilise l'authentification moderne basée sur des tokens
+
+### Migration depuis le webservice legacy
+Si vous mettez à jour depuis PrestaShop 8, notez que le système de webservice legacy a été remplacé. La nouvelle API Admin offre une meilleure performance, sécurité et expérience développeur.
+
+{% hint style="info" %}
+Pour la documentation détaillée de l'API et des exemples d'utilisation, visitez la [Documentation Développeur PrestaShop](https://devdocs.prestashop-project.org/9/admin-api/).
+{% endhint %}
+
 ## Ajouter une nouvelle clé <a href="#parametresduserviceweb-ajouterunenouvellecle" id="parametresduserviceweb-ajouterunenouvellecle"></a>
 
 Le bouton "Ajouter une clé de webservice" vous emmène au formulaire de création :

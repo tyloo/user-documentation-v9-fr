@@ -12,6 +12,38 @@ Vous pouvez activer une taille d'image pour un contenu spécifique directement d
 
 Quand vous ajoutez un nouveau thème à votre boutique, le thème ajoutera lui-même les tailles d'images dont il a besoin. Par défaut, les tailles disponibles sont celles du thème par défaut, Classic.
 
+## Support des formats d'image PrestaShop 9
+
+PrestaShop 9 introduit le support des formats d'image modernes pour améliorer les performances de votre boutique :
+
+### Support WebP
+- **Meilleure compression** : Les images WebP sont généralement 25-35% plus petites que les images JPEG équivalentes
+- **Préservation de la qualité** : Maintient une haute qualité d'image tout en réduisant la taille du fichier
+- **Support large des navigateurs** : Supporté par tous les navigateurs modernes
+- **Conversion automatique** : PrestaShop peut automatiquement convertir les images téléchargées au format WebP
+
+### Support AVIF
+- **Compression avancée** : AVIF fournit une compression encore meilleure que WebP
+- **Format de nouvelle génération** : Dernier format d'image avec des algorithmes de compression supérieurs
+- **Optimisation de la qualité** : Excellent rapport qualité-taille pour les images web
+- **Avenir garanti** : Standard industriel pour les applications web modernes
+
+### Avantages
+- **Chargement de page plus rapide** : Fichiers d'image plus petits signifient de meilleures performances de site
+- **Meilleur SEO** : Scores Core Web Vitals améliorés
+- **Bande passante réduite** : Coûts d'hébergement plus bas et meilleure expérience utilisateur
+- **Optimisation mobile** : Meilleures performances sur les appareils mobiles
+
+### Configuration
+Pour activer ces formats :
+1. Allez dans **Paramètres avancés > Performance**
+2. Activez le support **WebP** et **AVIF**
+3. Configurez les paramètres de qualité pour chaque format
+
+{% hint style="info" %}
+Les formats d'image modernes comme WebP et AVIF peuvent considérablement améliorer la vitesse de chargement et l'expérience utilisateur de votre boutique.
+{% endhint %}
+
 ## Ajouter une nouvelle taille d'image <a href="#parametresdesimages-ajouterunenouvelletailledimage" id="parametresdesimages-ajouterunenouvelletailledimage"></a>
 
 Vous pouvez facilement ajouter une nouvelle taille d'image, et même configurer les types de contenus auxquels elle s'applique.

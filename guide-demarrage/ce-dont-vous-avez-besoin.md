@@ -1,23 +1,23 @@
 ---
-description: Cette page liste tout ce dont vous avez besoin pour installer PrestaShop 8.
+description: Cette page liste tout ce dont vous avez besoin pour installer PrestaShop 9.
 ---
 
 # Ce dont vous avez besoin
 
 ## Instructions de configuration rapides <a href="#cedontvousavezbesoin-instructionsdeconfigurationrapides" id="cedontvousavezbesoin-instructionsdeconfigurationrapides"></a>
 
-Voici une synthèse de ce dont vous avez besoin pour commencer l’installation de PrestaShop 8. Vous trouverez, si nécessaire, des instructions plus détaillées dans les sections suivantes.
+Voici une synthèse de ce dont vous avez besoin pour commencer l'installation de PrestaShop 9. Vous trouverez, si nécessaire, des instructions plus détaillées dans les sections suivantes.
 
 ## Configuration requise
 
-* **Système :** Unix, Linux ou Windows
-* **MySQL :** 5.6 ou version ultérieure
-* **PHP :** 7.2 ou version ultérieure.
+* **Système :** Unix, Linux ou Windows
+* **MySQL :** 5.6 ou version ultérieure
+* **PHP :** 8.1 ou version ultérieure (8.1, 8.2, 8.3, 8.4 supportés).
 * **Dans votre fichier `php.ini`:**
-  * **Réglages utiles :**
-    * `allow_url_fopen` réglé sur **“On”✅** (Activé),
-    * `register_globals` réglé sur **“Off”** ❌(Désactivé),
-    * `upload_max_filesize` réglé sur **“16MB”** (ou plus).
+  * **Réglages utiles :**
+    * `allow_url_fopen` réglé sur **"On"✅** (Activé),
+    * `register_globals` réglé sur **"Off"** ❌(Désactivé),
+    * `upload_max_filesize` réglé sur **"16MB"** (ou plus).
   * **Extensions PHP indispensables:**
     * **CURL:** le CURL ([Client URL extension](https://php.net/manual/en/book.curl.php)) permet de télécharger des ressources à distance, comme des modules ou des packs de langue.
     * **DOM:** l'extension [DOM ](https://php.net/manual/en/book.dom.php)est requise afin d'analyser les documents XML.
@@ -26,10 +26,14 @@ Voici une synthèse de ce dont vous avez besoin pour commencer l’installation 
     * **Intl:** l'extension [ICONV ](https://www.php.net/manual/en/book.iconv.php) permet de convertir les jeux de caractères.
     * **Mbstring:** l'exension [Multibyte string ](https://www.php.net/manual/en/book.mbstring.php)permet de manipuler des chaînes n'importe où.
     * **Zip:** l'extension [Zip](https://php.net/manual/en/book.zip.php) permet de décompresser les fichiers compressés, comme les modules ou packs de langues.
-    * **JSON:** l'extension [JSON ](https://www.php.net/manual/en/json.installation.php)permet de prendre en charge le format JSON.
+    * **JSON:** l'extension [JSON ](https://www.php.net/manual/json.installation.php)permet de prendre en charge le format JSON.
     * **Iconv:** l'extension [ICONV](https://www.php.net/manual/en/book.iconv.php) permet de convertir des jeux de caractères.
 * **Outils serveur utiles :**
   * Cron/[Crontab](https://crontab.guru/), [Memcached](https://memcached.org/).
+
+{% hint style="info" %}
+PrestaShop 9 est construit sur **Symfony 6.4 LTS** (version de support à long terme), qui garantit des mises à jour de sécurité jusqu'en **novembre 2027**. Cela apporte une performance améliorée, une base de sécurité renforcée et une architecture de code moderne et propre.
+{% endhint %}
 
 ### Pour un meilleur fonctionnement :
 

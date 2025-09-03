@@ -30,3 +30,41 @@ Afin d'utiliser celle-ci, activez la sur la page **Fonctionnalités nouvelles et
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
+
+## Nouvelles fonctionnalités de PrestaShop 9
+
+PrestaShop 9 introduit plusieurs fonctionnalités majeures et améliorations :
+
+### Nouvelle API Admin
+PrestaShop 9 dispose d'une **nouvelle API Admin** alimentée par API Platform, offrant :
+- Des points de terminaison RESTful pour une meilleure intégration avec les systèmes externes
+- Des capacités d'automatisation améliorées pour la gestion de la boutique
+- Une conception d'API moderne utilisant JSON et les standards REST
+- Une meilleure expérience développeur pour les intégrations personnalisées
+
+### Thème Hummingbird
+Un nouveau thème front-office construit avec :
+- **Bootstrap 5 LTS** pour des composants de design modernes et cohérents
+- **TypeScript** et convention de nommage CSS BEM
+- Performance et maintenabilité améliorées
+- Support des thèmes sombres et standards web modernes
+
+### Gestion des produits améliorée
+- Nouvelle interface de page produit dans le back-office
+- Système de gestion des déclinaisons amélioré
+- Meilleure performance et expérience utilisateur
+
+### Support WebP et AVIF
+- Support natif des formats d'image modernes
+- Performance de chargement des pages améliorée
+- Meilleure optimisation SEO
+
+### Symfony 6.4 LTS
+- Support à long terme jusqu'en novembre 2027
+- Performance et sécurité améliorées
+- Compatibilité PHP 8.1-8.4 moderne
+- Meilleurs outils et architecture développeur
+
+{% hint style="info" %}
+Ces fonctionnalités sont maintenant stables dans PrestaShop 9 et ne nécessitent plus l'activation de drapeaux de fonctionnalités expérimentales.
+{% endhint %}

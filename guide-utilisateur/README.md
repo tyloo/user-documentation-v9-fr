@@ -1,6 +1,6 @@
 # Guide de l'utilisateur
 
-## Guide de l'utilisateur PrestaShop 8
+## Guide de l'utilisateur PrestaShop 9
 
 PrestaShop propose une interface complète et intuitive, donnant accès à des centaines de fonctions standards que vous pouvez adapter ou personnaliser afin de répondre au mieux à vos besoins spécifiques.
 
@@ -8,13 +8,44 @@ Ce guide utilisateur vous aidera à vous familiariser avec toutes les fonctionna
 
 Vous pouvez poser vos questions directement sur notre forum, [http://www.prestashop.com/forums/](http://www.prestashop.com/forums/)
 
+## Nouveautés de PrestaShop 9
+
+PrestaShop 9 apporte des améliorations significatives et de nouvelles fonctionnalités :
+
+### 🚀 **Nouvelle API Admin**
+- API RESTful complète alimentée par API Platform
+- Meilleure intégration avec les systèmes externes et outils d'automatisation
+- Conception d'API moderne utilisant JSON et les standards REST
+- Meilleure expérience développeur pour les intégrations personnalisées
+
+### 🎨 **Thème Hummingbird**
+- Nouveau thème front-office construit avec Bootstrap 5
+- Performance et standards de design modernes améliorés
+- Meilleure expérience mobile et accessibilité
+
+### ⚡ **Performance Améliorée**
+- Fondation Symfony 6.4 LTS
+- Compatibilité PHP 8.1-8.4
+- Support des formats d'image WebP et AVIF
+- Cache et optimisation améliorés
+
+### 🛍️ **Meilleure Gestion des Produits**
+- Nouvelle interface de page produit (maintenant par défaut)
+- Gestion des combinaisons améliorée
+- Suivi des stocks et gestion améliorés
+
+### 🔧 **Expérience Développeur**
+- Architecture Symfony moderne
+- Meilleure gestion des modules avec des commandes CQRS
+- Hooks et options de personnalisation améliorés
+
 Chapitres de ce guide :
 
 * [Formations](formations.md)
 * [Personnaliser votre boutique](personnaliser-boutique.md)
 * [Se connecter au back office de PrestaShop](connexion-back-office.md)
 * [Découvrir la zone d'administration](decouvrir-zone-administration.md)
-* [Premiers pas avec PrestaShop 8](premiers-pas.md)
+* [Premiers pas avec PrestaShop 9](premiers-pas.md)
 * [Vendre avec PrestaShop](vendre/)
   * [Gérer les commandes](vendre/gerer-commandes/)
   * [Gérer le catalogue](vendre/gerer-catalogue/)

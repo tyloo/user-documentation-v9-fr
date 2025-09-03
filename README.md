@@ -1,6 +1,19 @@
 # Contribuer à la documentation
 
-Tout comme le logiciel PrestaShop, la [documentation](https://docs.prestashop-project.org) est ouverte à tous pour des suggestions, des idées, et des modifications. Tout le monde est bienvenu, et même encouragé, à contribuer à la traduction, à la mise à jour, et à l'écriture de la documentation utilisateur de PrestaShop 8.
+Tout comme le logiciel PrestaShop, la [documentation](https://docs.prestashop-project.org) est ouverte à tous pour des suggestions, des idées, et des modifications. Tout le monde est bienvenu, et même encouragé, à contribuer à la traduction, à la mise à jour, et à l'écriture de la documentation utilisateur de PrestaShop 9.
+
+## Documentation PrestaShop 9
+
+Cette documentation a été mise à jour pour refléter PrestaShop 9, qui apporte des améliorations significatives incluant :
+
+- **Nouvelle API Admin** alimentée par API Platform
+- **Thème Hummingbird** avec Bootstrap 5 et des standards modernes
+- **Performance améliorée** avec Symfony 6.4 LTS et support PHP 8.1-8.4
+- **Gestion des produits améliorée** avec la nouvelle page produit par défaut
+- **Support des formats d'image modernes** (WebP, AVIF)
+- **Meilleure gestion des modules** avec des commandes CQRS
+
+Pour des informations détaillées sur les fonctionnalités de PrestaShop 9, visitez les [notes de version officielles](https://build.prestashop-project.org/news/2025/prestashop-9-0-available/).
 
 <figure><img src=".gitbook/assets/Web image-PhotoAdobeStock_511091438_HD.jpg" alt=""><figcaption></figcaption></figure>
 
