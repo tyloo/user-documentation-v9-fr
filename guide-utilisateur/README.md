@@ -13,31 +13,47 @@ Vous pouvez poser vos questions directement sur notre forum, [http://www.prestas
 PrestaShop 9 apporte des améliorations significatives et de nouvelles fonctionnalités :
 
 ### 🚀 **Nouvelle API Admin**
-- API RESTful complète alimentée par API Platform
-- Meilleure intégration avec les systèmes externes et outils d'automatisation
-- Conception d'API moderne utilisant JSON et les standards REST
-- Meilleure expérience développeur pour les intégrations personnalisées
+- **API Platform 3** : API RESTful complète alimentée par API Platform
+- **Authentification OAuth2** : Système d'authentification moderne et sécurisé
+- **Documentation générée automatiquement** : Documentation API interactive à `/api/docs`
+- **Architecture CQRS** : Meilleure séparation des préoccupations
+- **Permissions granulaires** : Contrôle d'accès fin avec des portées
+- **Limitation de débit** : Protection intégrée contre les abus
 
 ### 🎨 **Thème Hummingbird**
-- Nouveau thème front-office construit avec Bootstrap 5
-- Performance et standards de design modernes améliorés
-- Meilleure expérience mobile et accessibilité
+- **Bootstrap 5.2 LTS** : Nouveau thème front-office avec framework moderne
+- **TypeScript & BEM CSS** : Développement amélioré avec sécurité des types et architecture propre
+- **Optimisé pour les performances** : Temps de chargement plus rapides et meilleurs Core Web Vitals
+- **Support du mode sombre** : Capacité de thème sombre intégrée
+- **Accessibilité** : Design conforme WCAG 2.1 AA
+- **Mobile First** : Design responsive optimisé pour tous les appareils
 
 ### ⚡ **Performance Améliorée**
-- Fondation Symfony 6.4 LTS
-- Compatibilité PHP 8.1-8.4
-- Support des formats d'image WebP et AVIF
-- Cache et optimisation améliorés
+- **Symfony 6.4 LTS** : Support à long terme jusqu'en novembre 2027
+- **Compatibilité PHP 8.1-8.4** : Support pour les versions PHP modernes
+- **Support WebP et AVIF** : Support natif pour les formats d'image modernes
+- **CSS Critique** : Styles above-the-fold intégrés pour un rendu plus rapide
+- **Lazy Loading** : Images et contenu chargés à la demande
 
 ### 🛍️ **Meilleure Gestion des Produits**
-- Nouvelle interface de page produit (maintenant par défaut)
-- Gestion des combinaisons améliorée
-- Suivi des stocks et gestion améliorés
+- **Nouvelle Page Produit** : Maintenant l'interface par défaut avec migration Symfony
+- **Gestion des Combinaisons Améliorée** : Génération et opérations en lot améliorées
+- **Système de Stock Delta** : Ajouter/soustraire les quantités de stock avec meilleur suivi
+- **Validation en Temps Réel** : Retour instantané sur les entrées de formulaire
+- **Nouveaux Hooks Développeur** : Options de personnalisation améliorées
 
 ### 🔧 **Expérience Développeur**
-- Architecture Symfony moderne
-- Meilleure gestion des modules avec des commandes CQRS
-- Hooks et options de personnalisation améliorés
+- **Architecture Moderne** : Migration Symfony complète avec templates Twig
+- **Commandes CQRS** : Meilleure gestion des modules et séparation de la logique métier
+- **Hooks Améliorés** : Nouveaux hooks pour la personnalisation de la page produit
+- **Support TypeScript** : Développement avec sécurité des types pour les thèmes
+- **Outils de Build Modernes** : Webpack et outils de développement contemporains
+
+### 🔒 **Sécurité & Fiabilité**
+- **Authentification Améliorée** : OAuth2 pour l'API Admin
+- **Meilleure Validation d'Entrée** : Pratiques de sécurité améliorées
+- **Protection XSS** : Protection cross-site scripting améliorée
+- **Sécurité des Sessions** : Gestion des sessions améliorée
 
 Chapitres de ce guide :
 
