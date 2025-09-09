@@ -30,3 +30,53 @@ Afin d'utiliser celle-ci, activez la sur la page **Fonctionnalités nouvelles et
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
+
+## Nouvelles fonctionnalités de PrestaShop 9
+
+PrestaShop 9 introduit plusieurs fonctionnalités majeures et améliorations qui sont maintenant **stables et prêtes pour la production** :
+
+### 🚀 Nouvelle API Admin
+PrestaShop 9 dispose d'une **nouvelle API Admin** alimentée par API Platform, offrant :
+- **API Platform 3** : Points de terminaison RESTful avec architecture moderne
+- **Authentification OAuth2** : Système d'authentification sécurisé et moderne
+- **Documentation générée automatiquement** : Documentation API interactive à `/api/docs`
+- **Architecture CQRS** : Meilleure séparation des préoccupations et performance
+- **Permissions granulaires** : Contrôle d'accès fin avec des portées
+- **Limitation de débit** : Protection intégrée contre les abus
+
+### 🎨 Thème Hummingbird
+Un nouveau thème front-office construit avec des technologies modernes :
+- **Bootstrap 5.2 LTS** : Dernière version du framework Bootstrap pour un design cohérent
+- **TypeScript & BEM CSS** : Développement amélioré avec sécurité des types et architecture propre
+- **Optimisé pour les performances** : Temps de chargement plus rapides et meilleurs Core Web Vitals
+- **Support du mode sombre** : Capacité de thème sombre intégrée
+- **Accessibilité** : Design conforme WCAG 2.1 AA
+- **Mobile First** : Design responsive optimisé pour tous les appareils
+
+### 🛍️ Gestion des produits améliorée
+- **Nouvelle Page Produit** : Maintenant l'interface par défaut avec migration Symfony
+- **Gestion des Combinaisons Améliorée** : Génération et opérations en lot améliorées
+- **Système de Stock Delta** : Ajouter/soustraire les quantités de stock avec meilleur suivi
+- **Validation en Temps Réel** : Retour instantané sur les entrées de formulaire
+- **Nouveaux Hooks Développeur** : Options de personnalisation améliorées pour les modules
+
+### ⚡ Performance & Technologie
+- **Symfony 6.4 LTS** : Support à long terme jusqu'en novembre 2027
+- **Compatibilité PHP 8.1-8.4** : Support pour les versions PHP modernes
+- **Support WebP et AVIF** : Support natif pour les formats d'image modernes
+- **CSS Critique** : Styles above-the-fold intégrés pour un rendu plus rapide
+- **Lazy Loading** : Images et contenu chargés à la demande
+
+### 🔒 Améliorations de sécurité
+- **Authentification Améliorée** : OAuth2 pour l'API Admin
+- **Meilleure Validation d'Entrée** : Pratiques de sécurité améliorées
+- **Protection XSS** : Protection cross-site scripting améliorée
+- **Sécurité des Sessions** : Gestion des sessions améliorée
+
+{% hint style="success" %}
+**Toutes les fonctionnalités de PrestaShop 9 sont maintenant stables et prêtes pour la production.** Aucun drapeau de fonctionnalité expérimentale n'est requis - ces fonctionnalités constituent l'expérience par défaut dans PrestaShop 9.
+{% endhint %}
+
+{% hint style="info" %}
+Pour des informations détaillées sur ces fonctionnalités, consultez le [Changelog PrestaShop 9](../prestashop-9-changelog.md) et la [documentation de l'API Admin](api-admin.md).
+{% endhint %}

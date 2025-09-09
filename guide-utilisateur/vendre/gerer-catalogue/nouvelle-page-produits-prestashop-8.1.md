@@ -4,10 +4,38 @@ description: >-
   PrestaShop 8.1.
 ---
 
-# Nouvelle page Produits (PrestaShop 8.1)
+# Nouvelle page Produits (PrestaShop 9)
 
 {% hint style="info" %}
-Afin d'utiliser la nouvelle page produit, activez la sur la page [Fonctionnalités nouvelles et expérimentales](../../configurer-boutique/parametres-avances/fonctionnalites-experimentales.md#fonctionnalites-nouvelles-et-experimentales-prestashop-8.1) sur **PrestaShop 8.1.**
+La nouvelle page produit est maintenant l'**interface par défaut dans PrestaShop 9**. Cette page produit améliorée offre de meilleures performances, une gestion des combinaisons améliorée et une expérience utilisateur plus intuitive. Aucun drapeau de fonctionnalité expérimentale n'est requis.
+
+## Quoi de neuf dans PrestaShop 9
+
+PrestaShop 9 apporte des améliorations significatives à la page produit :
+
+### 🚀 **Migration Symfony**
+- **Architecture moderne** : Migration complète depuis les contrôleurs legacy vers Symfony
+- **Templates Twig** : Remplacement des templates Smarty par le templating Twig moderne
+- **Meilleures performances** : Temps de chargement et de réponse de page améliorés
+- **Sécurité renforcée** : Pratiques de sécurité modernes et validation
+
+### 🎯 **Nouveaux hooks pour les développeurs**
+- `displayAdminProductsOptionsStepTop` : Ajouter du contenu en haut de l'onglet Options
+- `displayAdminProductsOptionsStepBottom` : Ajouter du contenu en bas de l'onglet Options
+- `displayAdminProductsPriceStepBottom` : Ajouter du contenu en bas de l'onglet Prix
+- `displayAdminProductsSeoStepBottom` : Ajouter du contenu en bas de l'onglet SEO
+
+### ⚡ **Expérience utilisateur améliorée**
+- **Navigation améliorée** : Meilleure organisation et flux des onglets
+- **Validation en temps réel** : Retour instantané sur les entrées de formulaire
+- **Meilleure gestion d'erreurs** : Messages d'erreur et validation clairs
+- **Design responsive** : Optimisé pour toutes les tailles d'écran
+
+### 🔧 **Améliorations techniques**
+- **Commandes CQRS** : Meilleure séparation des préoccupations
+- **Validation de formulaires** : Validation côté client et serveur améliorée
+- **Intégration API** : Meilleure intégration avec la nouvelle API Admin
+- **Compatibilité des modules** : Système de hooks amélioré pour les développeurs de modules
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/image (12) (2).png" alt=""><figcaption></figcaption></figure>
